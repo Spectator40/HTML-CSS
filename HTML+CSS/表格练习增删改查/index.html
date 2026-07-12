@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格增删改查练习</title>
+    <!-- 外联样式 -->
+    <link rel="stylesheet" href="table.css">
+    <script src="table.js" defer></script>
+</head>
+
+<body>
+    <h1 style="text-align: center;">表格增删改查练习</h1>
+    <button onclick="addRow()">添加数据</button>
+    <table id="table">
+        <tr>
+            <th>姓名</th>
+            <th>联系方式</th>
+            <th>操作</th>
+        </tr>
+        <tr>
+            <td>RayStone</td>
+            <td>1041225438</td>
+            <td>
+                <button onclick="editRow(this)"> 修改</button>
+                <button onclick="deleteRow(this)">删除</button>
+            </td>
+        </tr>
+        <ol>
+
+        </ol>
+    </table>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>窗口操作</title>
+    <script>
+        // 在全局保存窗口引用
+        var openedWindow = null;
+        
+        function Wopen() {
+            // 如果已有窗口，先关闭
+            if (openedWindow && !openedWindow.closed) {
+                openedWindow.close();
+            }
+            // 打开新窗口并保存引用
+            openedWindow = window.open(
+                "https://www.bilibili.com",
+                "_blank",
+                "width=800,height=600,left=100,top=100"
+            );
+        }
+        
+        function Wclose() {
+            // 关闭我们打开的窗口
+            if (openedWindow && !openedWindow.closed) {
+                openedWindow.close();
+                openedWindow = null;
+                alert("窗口已关闭");
+            } else {
+                alert("没有需要关闭的窗口");
+            }
+        }
+    </script>
+</head>
+<body>
+    <button onclick="Wopen()">打开B站</button>
+    <button onclick="Wclose()">学习呢，别闹了</button>
+    <p style="color: gray; font-size: 12px;">
+        提示：现在可以正常关闭打开的窗口了
+    </p>
+</body>
+</html>
