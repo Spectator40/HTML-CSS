@@ -31,14 +31,11 @@ function editRow(button) {
 
     var inputName = prompt("请输入新的姓名：", nameCell.innerHTML);
     var inputPhone = prompt("请输入新的联系方式：", phoneCell.innerHTML);
-    if (inputName !== null) {
+
+    if (inputName !== null && inputName.trim() !== "") {
         nameCell.innerHTML = inputName;
     }
-    else
-        nameCell.innerHTML = "无输入";
-    if (inputPhone !== null) {
+    if (inputPhone !== null && inputPhone.trim() !== "") {
         phoneCell.innerHTML = inputPhone;
     }
-    else
-        phoneCell.innerHTML = "无输入";
 }
